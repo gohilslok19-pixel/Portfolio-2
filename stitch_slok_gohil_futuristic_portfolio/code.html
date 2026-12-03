@@ -1,0 +1,1134 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slok Gohil — Aspiring AI Engineer &amp; Full-Stack Developer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'neon-red': '#FF1E1E',
+        'dark-charcoal': '#101010',
+        'charcoal-grey': '#DADADA',
+        'tech-white': '#F5F5F5',
+        'secondary-dark': '#191919',
+        'muted-text': '#929292',
+        'primary': '#FF1E1E',
+        'on-primary': '#101010',
+        'primary-container': '#410001',
+        'on-primary-container': '#FFDAD5',
+        'primary-bright': '#FF5546',
+        'surface': '#101010',
+        'on-surface': '#F5F5F5',
+        'surface-container': '#191919',
+        'on-surface-container': '#F5F5F5',
+        'surface-container-high': '#313030',
+        'on-surface-variant': '#929292',
+        'outline': '#474646',
+        'outline-variant': '#313030',
+        'on-dark-red': '#FFDAD5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Orbitron"', 'sans-serif'],
+        'headline': ['"Orbitron"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Orbitron"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-tech': ['11px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '250ms',
+        'section-reveal': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'section-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'section-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Orbitron:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    /* Subtle technical grid background */
+    .tech-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(218, 218, 218, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(218, 218, 218, 0.045) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    /* Subtle HUD scanline texture for portrait slot */
+    .hud-scanlines {
+      background-image: repeating-linear-gradient(
+        to bottom,
+        rgba(255, 30, 30, 0.04) 0px,
+        rgba(255, 30, 30, 0.04) 1px,
+        transparent 1px,
+        transparent 4px
+      );
+    }
+
+    /* Scroll reveal */
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-section {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden pb-24">
+
+  <!-- Fixed Top Navigation Bar -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-surface/85 backdrop-blur-md border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-16 h-20 flex items-center justify-between gap-4">
+      <!-- Left: Minimalist Studio Brand Logo -->
+      <a href="#home" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded px-1">
+        <div class="flex items-center justify-center w-10 h-10 rounded bg-surface-container border border-primary shadow-[0_0_16px_rgba(255,30,30,0.22)]">
+          <span class="font-display text-title-lg text-primary tracking-tight">SG</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-label-lg text-on-surface tracking-widest uppercase">SL0K</span>
+          <span class="font-label text-label-tech text-on-surface-variant tracking-widest uppercase">SLOK GOHIL</span>
+        </div>
+      </a>
+
+      <!-- Center/Right: Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-6">
+        <a href="#home" data-nav-link="home" class="nav-link font-label text-label-tech uppercase text-primary border-b-2 border-primary pb-1 transition-colors duration-state-change">HOME</a>
+        <a href="#about" data-nav-link="about" class="nav-link font-label text-label-tech uppercase text-on-surface-variant hover:text-on-surface pb-1 border-b-2 border-transparent transition-colors duration-state-change">ABOUT</a>
+        <a href="#education" data-nav-link="education" class="nav-link font-label text-label-tech uppercase text-on-surface-variant hover:text-on-surface pb-1 border-b-2 border-transparent transition-colors duration-state-change">EDUCATION</a>
+        <a href="#skills" data-nav-link="skills" class="nav-link font-label text-label-tech uppercase text-on-surface-variant hover:text-on-surface pb-1 border-b-2 border-transparent transition-colors duration-state-change">SKILLS</a>
+        <a href="#projects" data-nav-link="projects" class="nav-link font-label text-label-tech uppercase text-on-surface-variant hover:text-on-surface pb-1 border-b-2 border-transparent transition-colors duration-state-change">PROJECTS</a>
+        <a href="#achievements" data-nav-link="achievements" class="nav-link font-label text-label-tech uppercase text-on-surface-variant hover:text-on-surface pb-1 border-b-2 border-transparent transition-colors duration-state-change">ACHIEVEMENTS</a>
+        <a href="#certificates" data-nav-link="certificates" class="nav-link font-label text-label-tech uppercase text-on-surface-variant hover:text-on-surface pb-1 border-b-2 border-transparent transition-colors duration-state-change">CERTIFICATES</a>
+        <a href="#contact" data-nav-link="contact" class="nav-link font-label text-label-tech uppercase text-on-surface-variant hover:text-on-surface pb-1 border-b-2 border-transparent transition-colors duration-state-change">CONTACT</a>
+      </nav>
+
+      <!-- Right: Glowing Red CTA + Mobile Menu Toggle -->
+      <div class="flex items-center gap-3">
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-primary text-on-primary font-label uppercase tracking-wider shadow-[0_0_20px_rgba(255,30,30,0.32)] hover:bg-primary-bright hover:shadow-[0_0_28px_rgba(255,30,30,0.5)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-95 transition-transform transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="text-label-lg font-label">LET&#39;S TALK</span>
+        </a>
+
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container border border-outline-variant text-on-surface hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="hidden xl:hidden bg-surface-container border-t border-outline-variant px-6 py-6">
+      <nav aria-label="Mobile Navigation" class="flex flex-col gap-4">
+        <a href="#home" class="mobile-nav-link font-label text-label-lg uppercase text-primary">HOME</a>
+        <a href="#about" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary">ABOUT</a>
+        <a href="#education" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary">EDUCATION</a>
+        <a href="#skills" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary">SKILLS</a>
+        <a href="#projects" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary">PROJECTS</a>
+        <a href="#achievements" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary">ACHIEVEMENTS</a>
+        <a href="#certificates" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary">CERTIFICATES</a>
+        <a href="#contact" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary">CONTACT</a>
+        <a href="#contact" class="mobile-nav-link mt-2 inline-flex items-center justify-center px-5 py-3 rounded bg-primary text-on-primary font-label text-label-lg uppercase">LET&#39;S TALK</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pt-20">
+
+    <!-- ========================================================= -->
+    <!-- HERO SECTION -->
+    <!-- ========================================================= -->
+    <section id="home" class="relative min-h-[1024px] flex flex-col justify-between tech-grid-bg border-b border-outline-variant overflow-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <!-- Subtle Red Ambient Lighting & Particle Canvas -->
+      <canvas id="hero-particles" aria-hidden="true" class="absolute inset-0 w-full h-full pointer-events-none opacity-70"></canvas>
+      <div aria-hidden="true" class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-primary/10 blur-3xl pointer-events-none"></div>
+      <div aria-hidden="true" class="absolute bottom-0 left-1/4 w-80 h-80 rounded-full bg-primary/5 blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-7xl w-full mx-auto px-6 md:px-10 lg:px-16 pt-12 pb-10 lg:pt-20 lg:pb-14 flex-1 flex items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
+
+          <!-- LEFT SIDE: 7 Columns -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-3 self-start px-3 py-1.5 rounded bg-surface-container border border-outline-variant">
+              <span class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(255,30,30,0.8)]"></span>
+              <span class="font-label text-label-tech uppercase text-on-surface-variant">[ PORTFOLIO / 2026 ]</span>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <p class="font-headline text-title-lg text-on-surface-variant uppercase tracking-widest">
+                HELLO, I&#39;M
+              </p>
+              <h1 class="font-display text-display-xl-mobile md:text-display-lg lg:text-display-xl uppercase tracking-tight text-on-surface text-balance">
+                SL<span class="text-primary">O</span>K<br>
+                G<span class="text-primary">O</span>H<span class="text-primary">I</span>L.
+              </h1>
+            </div>
+
+            <p class="font-label text-label-lg md:text-title-lg uppercase text-primary-bright tracking-wider">
+              ASPIRING AI ENGINEER | FULL-STACK DEVELOPER
+            </p>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              &#34;Turning ideas into intelligent digital experiences through code, creativity, and innovation.&#34;
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <!-- Primary CTA -->
+              <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="magnetic-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-primary text-on-primary font-label uppercase tracking-wider shadow-[0_0_24px_rgba(255,30,30,0.32)] hover:bg-primary-bright hover:shadow-[0_0_32px_rgba(255,30,30,0.5)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-95 transition-transform transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">EXPLORE MY WORK</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <!-- Secondary CTA -->
+              <button id="resume-trigger-btn" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="magnetic-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-surface-container text-on-surface border border-outline hover:border-primary hover:text-primary-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-95 transition-transform transition-colors duration-state-change font-label uppercase tracking-wider">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">DOWNLOAD RESUME</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE: 5 Columns — Futuristic Portrait Frame (Ready for Uploaded Photo) -->
+          <div class="lg:col-span-5 relative flex items-center justify-center">
+            <div class="relative w-full max-w-md aspect-[4/5] rounded-xl bg-surface-container border border-outline-variant shadow-[0_0_48px_rgba(255,30,30,0.16)] overflow-hidden flex flex-col items-center justify-center p-6 hud-scanlines">
+              <!-- Neon Red Rim Corner Brackets -->
+              <div aria-hidden="true" class="absolute top-3 left-3 w-6 h-6 border-t-2 border-l-2 border-primary"></div>
+              <div aria-hidden="true" class="absolute top-3 right-3 w-6 h-6 border-t-2 border-r-2 border-primary"></div>
+              <div aria-hidden="true" class="absolute bottom-3 left-3 w-6 h-6 border-b-2 border-l-2 border-primary"></div>
+              <div aria-hidden="true" class="absolute bottom-3 right-3 w-6 h-6 border-b-2 border-r-2 border-primary"></div>
+
+              <!-- Subtle Red Rim Glow Behind Subject -->
+              <div aria-hidden="true" class="absolute inset-x-10 bottom-0 h-3/4 rounded-full bg-primary/15 blur-2xl pointer-events-none"></div>
+
+              <!-- Portrait Slot (Preserves Identity — Ready for User's Uploaded Photo) -->
+              <div id="portrait-preview-container" class="relative z-10 w-full h-full flex flex-col items-center justify-center text-center gap-4">
+                <div class="w-32 h-32 rounded-full bg-surface border border-primary/60 shadow-[0_0_24px_rgba(255,30,30,0.28)] flex items-center justify-center">
+                  <span class="material-symbols-outlined text-display-lg text-primary" aria-hidden="true">person</span>
+                </div>
+                <div class="flex flex-col gap-1 px-4">
+                  <span class="font-label text-label-lg text-on-surface uppercase tracking-wider">PORTRAIT SLOT</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Upload your photo to replace this frame with Neon Red rim lighting</span>
+                </div>
+                <label class="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded bg-surface border border-outline hover:border-primary text-on-surface font-label text-label-tech uppercase transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md text-primary" aria-hidden="true">upload</span>
+                  <span>PREVIEW PHOTO</span>
+                  <input id="portrait-upload-input" type="file" accept="image/*" class="sr-only">
+                </label>
+              </div>
+              <img id="portrait-uploaded-img" src alt="Slok Gohil portrait" class="hidden relative z-10 w-full h-full object-cover rounded-lg">
+
+              <!-- Floating Technical HUD Elements -->
+              <div aria-hidden="true" class="absolute top-6 left-6 z-20 px-2.5 py-1 rounded bg-surface/90 border border-outline-variant font-label text-label-tech text-primary">&lt;/&gt;</div>
+              <div aria-hidden="true" class="absolute top-16 right-6 z-20 px-2.5 py-1 rounded bg-surface/90 border border-primary/50 font-label text-label-tech text-on-surface">AI</div>
+              <div aria-hidden="true" class="absolute bottom-20 left-5 z-20 px-2.5 py-1 rounded bg-surface/90 border border-outline-variant font-label text-label-tech text-on-surface-variant">01</div>
+              <div aria-hidden="true" class="absolute bottom-14 right-6 z-20 px-2.5 py-1 rounded bg-surface/90 border border-outline-variant font-label text-label-tech text-primary-bright">CODE</div>
+              <div aria-hidden="true" class="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 px-3 py-1 rounded bg-surface/90 border border-primary font-label text-label-tech text-on-surface">SG // 2026</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Bottom Slogan & Scroll Indicator -->
+      <div class="relative z-10 max-w-7xl w-full mx-auto px-6 md:px-10 lg:px-16 pb-8 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-outline-variant/60 pt-5">
+        <p class="font-display text-label-lg tracking-widest uppercase text-on-surface">
+          BUILD. <span class="text-primary">INNOVATE.</span> GROW.
+        </p>
+        <a href="#about" class="inline-flex items-center gap-2 font-label text-label-tech uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+          <span>SCROLL TO EXPLORE</span>
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">keyboard_arrow_down</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 01 / ABOUT ME -->
+    <!-- ========================================================= -->
+    <section id="about" class="reveal-section py-20 lg:py-24 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-16">
+        <div class="flex flex-col gap-3 mb-12">
+          <span class="font-label text-label-tech uppercase text-primary">01 / ABOUT ME</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface text-balance">
+            ENGINEERING IDEAS. <span class="text-primary">BUILDING THE FUTURE.</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-12">
+          <!-- Left: Narrative -->
+          <div class="lg:col-span-7 flex flex-col gap-4 text-on-surface-variant font-body text-body-lg text-pretty">
+            <p>
+              I&#39;m <span class="text-on-surface font-medium">Slok Gohil</span>, a passionate Computer Engineering student at <span class="text-on-surface font-medium">Vidyalankar Polytechnic</span> with a strong interest in Artificial Intelligence, software development, and modern web technologies.
+            </p>
+            <p>
+              I enjoy transforming creative ideas into practical digital solutions through coding, problem-solving, and continuous learning.
+            </p>
+            <p>
+              My interests include building AI-powered applications, developing responsive web experiences, and exploring emerging technologies.
+            </p>
+            <p>
+              My goal is to become a skilled software and AI engineer, contribute to innovative projects, and create technology that solves real-world problems.
+            </p>
+          </div>
+
+          <!-- Right: Abstract Digital Visual + Technical Info Cards -->
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <div class="relative rounded-lg overflow-hidden border border-outline-variant bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHR998JjVWDtKf7OVWI8exMBjfJ4t8_-YriXsENQvqsX2HL70Ao6tWPXJ4BIe87_LbPZccMDUqoLmXk_V4RDL6xcMbPDe4WHkgPc6VgY-LNNAsn4-2WmFR-bBzC7GqWi_-0o0oJHOE2P_9Gq9hfmt2aFuQUWcXE550OI-aQUvknwv4nzmRaoPQkE5ykbqjhs8LCXSBdBBR3b5cPCOt9BVlLeYcaLLbZvqazXzJJNgu_5amCxkKFetHQ77XvC36" alt="Abstract futuristic neural network sculpture" class="w-full aspect-square object-cover">
+              <div class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md border border-outline-variant rounded-lg p-4 flex items-center justify-between gap-4">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-tech uppercase text-primary-bright">INSTITUTION</span>
+                  <span class="font-body text-body-sm text-on-surface">Vidyalankar Polytechnic</span>
+                </div>
+                <div class="flex flex-col text-right">
+                  <span class="font-label text-label-tech uppercase text-on-surface-variant">FOCUS</span>
+                  <span class="font-body text-body-sm text-on-surface">AI &amp; Full-Stack</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Three Highlight Cards (Full-Width 3-Column Row) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article data-component-id="card-highlight" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-6 flex items-center gap-4 transition-colors duration-card-hover">
+            <span data-design-text-token="headline-md" class="font-display text-headline-md text-primary tabular-nums counter-value" data-target="1" data-prefix="0">01</span>
+            <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface font-semibold">Computer Engineering Student</p>
+          </article>
+
+          <article data-component-id="card-highlight" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-6 flex items-center gap-4 transition-colors duration-card-hover">
+            <span data-design-text-token="headline-md" class="font-display text-headline-md text-primary tabular-nums counter-value" data-target="2" data-prefix="0">02</span>
+            <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface font-semibold">AI &amp; Software Development</p>
+          </article>
+
+          <article data-component-id="card-highlight" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-6 flex items-center gap-4 transition-colors duration-card-hover">
+            <span data-design-text-token="headline-md" class="font-display text-headline-md text-primary tabular-nums counter-value" data-target="3" data-prefix="0">03</span>
+            <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface font-semibold">Continuous Learner</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 02 / EDUCATION -->
+    <!-- ========================================================= -->
+    <section id="education" class="reveal-section py-20 lg:py-24 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-16">
+        <div class="flex flex-col gap-3 mb-12">
+          <span class="font-label text-label-tech uppercase text-primary">02 / EDUCATION</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface">
+            MY LEARNING <span class="text-primary">JOURNEY.</span>
+          </h2>
+        </div>
+
+        <!-- Futuristic Vertical Red Timeline -->
+        <div class="relative pl-8 md:pl-12 border-l-2 border-primary max-w-4xl">
+          <!-- Timeline Node -->
+          <div aria-hidden="true" class="absolute -left-2.5 top-6 w-5 h-5 rounded-full bg-surface border-2 border-primary shadow-[0_0_16px_rgba(255,30,30,0.8)]"></div>
+
+          <article data-component-id="card-timeline" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-6 md:p-8 flex flex-col gap-5 transition-colors duration-card-hover">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-primary-container border border-primary/60">
+                <span class="material-symbols-outlined text-primary text-body-md" aria-hidden="true">school</span>
+                <span data-design-text-token="label-tech" class="font-label text-label-tech uppercase text-on-primary-container tabular-nums">2025 – 2028</span>
+              </div>
+              <span data-design-text-token="label-tech" class="font-label text-label-tech uppercase text-primary-bright">
+                CURRENT STATUS: SECOND YEAR
+              </span>
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-on-surface">
+                DIPLOMA IN COMPUTER ENGINEERING
+              </h3>
+              <p data-design-text-token="title-md" class="font-label text-title-md uppercase text-on-surface-variant tracking-wider">
+                VIDYALANKAR POLYTECHNIC
+              </p>
+            </div>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+              Building a strong foundation in computer engineering, programming, databases, software development, and emerging technologies.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 03 / EXPERTISE -->
+    <!-- ========================================================= -->
+    <section id="skills" class="reveal-section py-20 lg:py-24 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div class="flex flex-col gap-3">
+            <span class="font-label text-label-tech uppercase text-primary">03 / EXPERTISE</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface">
+              MY TECH <span class="text-primary">STACK.</span>
+            </h2>
+          </div>
+
+          <!-- Interactive Category Filter Tabs -->
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Skill Categories">
+            <button type="button" data-skill-filter="all" class="skill-filter-btn px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-tech uppercase transition-colors duration-state-change">ALL</button>
+            <button type="button" data-skill-filter="languages" class="skill-filter-btn px-3.5 py-2 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-on-surface font-label text-label-tech uppercase transition-colors duration-state-change">LANGUAGES</button>
+            <button type="button" data-skill-filter="frontend" class="skill-filter-btn px-3.5 py-2 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-on-surface font-label text-label-tech uppercase transition-colors duration-state-change">FRONTEND</button>
+            <button type="button" data-skill-filter="database" class="skill-filter-btn px-3.5 py-2 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-on-surface font-label text-label-tech uppercase transition-colors duration-state-change">DATABASE</button>
+            <button type="button" data-skill-filter="tools" class="skill-filter-btn px-3.5 py-2 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-on-surface font-label text-label-tech uppercase transition-colors duration-state-change">TOOLS</button>
+            <button type="button" data-skill-filter="ai" class="skill-filter-btn px-3.5 py-2 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-on-surface font-label text-label-tech uppercase transition-colors duration-state-change">AI &amp; EMERGING</button>
+          </div>
+        </div>
+
+        <!-- Skill Categories Dashboard -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Programming Languages -->
+          <div data-skill-group="languages" class="skill-group bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-6 flex flex-col gap-5 transition-colors duration-card-hover">
+            <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+              <h3 class="font-headline text-title-md uppercase text-on-surface">PROGRAMMING LANGUAGES</h3>
+              <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">code</span>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">terminal</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">Python</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">memory</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">C++</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">javascript</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">JavaScript</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">data_object</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">TypeScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend Development -->
+          <div data-skill-group="frontend" class="skill-group bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-6 flex flex-col gap-5 transition-colors duration-card-hover">
+            <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+              <h3 class="font-headline text-title-md uppercase text-on-surface">FRONTEND DEVELOPMENT</h3>
+              <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">web</span>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">html</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">HTML5</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">css</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">CSS3</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">deployed_code</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">React.js</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">layers</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">Next.js</span>
+              </div>
+              <div class="col-span-2 flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">palette</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI & Emerging Technologies -->
+          <div data-skill-group="ai" class="skill-group bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-6 flex flex-col gap-5 transition-colors duration-card-hover">
+            <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+              <h3 class="font-headline text-title-md uppercase text-on-surface">AI &amp; EMERGING TECH</h3>
+              <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">psychology</span>
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">auto_awesome</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">Generative AI</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">api</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">Gemini API</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">neurology</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">AI Application Development</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div data-skill-group="database" class="skill-group bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-6 flex flex-col gap-5 transition-colors duration-card-hover">
+            <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+              <h3 class="font-headline text-title-md uppercase text-on-surface">DATABASE</h3>
+              <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">database</span>
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">table_chart</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Environment -->
+          <div data-skill-group="tools" class="skill-group md:col-span-2 bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-6 flex flex-col gap-5 transition-colors duration-card-hover">
+            <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+              <h3 class="font-headline text-title-md uppercase text-on-surface">TOOLS &amp; ENVIRONMENT</h3>
+              <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">build</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">commit</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">Git</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">hub</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">GitHub</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">integration_instructions</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">VS Code</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">android</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">Android Studio</span>
+              </div>
+              <div class="flex items-center gap-2.5 p-3 rounded bg-surface border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">rocket_launch</span>
+                <span class="font-body text-body-sm text-on-surface font-medium">Antigravity</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 04 / SELECTED WORK -->
+    <!-- ========================================================= -->
+    <section id="projects" class="reveal-section py-20 lg:py-24 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-16">
+        <div class="flex flex-col gap-3 mb-12">
+          <span class="font-label text-label-tech uppercase text-primary">04 / SELECTED WORK</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface">
+            IDEAS INTO <span class="text-primary">REALITY.</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- FEATURED PROJECT 01 (Largest Featured Card) -->
+          <article data-component-id="card-featured-project" data-component-type="card" data-component-variant="action" class="lg:col-span-12 bg-surface-container border border-outline-variant hover:border-primary rounded-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 transition-colors duration-card-hover group">
+            <div class="lg:col-span-7 overflow-hidden bg-surface">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQd5_vunpnZtqRoo5vw8s2Mj5W1CJIcA2GKHhtjVaWw3tT4zYpZMpyPYQNLIfLLaBlAVy-peQuV_UB0p7DaUPY_kphdoVTdZjUw5LyV8yCc-lqQSx_Cm9VLbCraYuK4Cy0DGGOVGFI7yshrXEwgnmgvTxMOmLWRz7eJy-bnXUitu6qYnsrui9bjDRsiQibYUC8w0uMkBlSe4wdb13pUT-Xw1VoYwiPgGjoEBzkT8bIa2PW-EBW4NySMq6qX3pxMQ" alt="ProjectPulse SIH26122 AI construction intelligence preview" class="w-full h-64 lg:h-full object-cover group-hover:scale-105 transition-transform duration-card-hover">
+            </div>
+            <div class="lg:col-span-5 p-6 md:p-8 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-tech uppercase text-primary">FEATURED PROJECT // 01</span>
+                  <span class="px-2.5 py-1 rounded bg-primary-container border border-primary/50 font-label text-label-tech text-on-primary-container">SIH26122</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-on-surface">
+                  PROJECTPULSE SIH26122
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  An AI-powered construction progress intelligence solution designed to connect site progress reports with project schedules through intelligent activity matching, evidence tracking, and human validation.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span class="px-3 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">AI</span>
+                  <span class="px-3 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">NLP</span>
+                  <span class="px-3 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">Semantic Matching</span>
+                  <span class="px-3 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">Construction Technology</span>
+                </div>
+              </div>
+              <footer class="flex flex-wrap items-center gap-3 pt-4 border-t border-outline-variant">
+                <a href="#projects" class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg uppercase hover:bg-primary-bright transition-colors duration-state-change">
+                  <span>VIEW PROJECT</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+                <a href="https://github.com/gohilslok19-pixel" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-surface border border-outline text-on-surface font-label text-label-lg uppercase hover:border-primary transition-colors duration-state-change">
+                  <span>GITHUB</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- FEATURED PROJECT 02 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-6 bg-surface-container border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col justify-between transition-colors duration-card-hover group">
+            <div>
+              <div class="overflow-hidden bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwgYqXZnP6j0OHOfsja1VtogjEYawiCcNDLXYG1uYm55dlVgU73ZoFly4Uo7dTmUY71j2FQbt3kZqx9RdrHlSNtFFajGQwVMaalv_Ex4WCqkpdspGutAOx1dec_gVTknmllBLSKKPxfFxz1BrkSghBDMyLrCOMAgzYDh05lK7d4wbVmaiifDY8C6qwNtOtbPtTPr6iEJhfpYvswxYaDauV2BSCa2H738s2iBYtWYu90YeClE_JJReBITl_9g" alt="AI Quiz Arena interface preview" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-card-hover">
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <span class="font-label text-label-tech uppercase text-primary">PROJECT // 02</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">AI QUIZ ARENA</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  An interactive AI-powered quiz application designed to make learning more engaging through technology.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">Next.js</span>
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">React</span>
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">TypeScript</span>
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">Tailwind CSS</span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-6 pb-6 pt-4 border-t border-outline-variant flex items-center gap-3">
+              <a href="#projects" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-primary text-on-primary font-label text-label-lg uppercase hover:bg-primary-bright transition-colors duration-state-change">VIEW PROJECT</a>
+              <a href="https://github.com/gohilslok19-pixel" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-surface border border-outline text-on-surface font-label text-label-lg uppercase hover:border-primary transition-colors duration-state-change">GITHUB</a>
+            </footer>
+          </article>
+
+          <!-- FEATURED PROJECT 03 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-6 bg-surface-container border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col justify-between transition-colors duration-card-hover group">
+            <div>
+              <div class="overflow-hidden bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnPgq3WN34wdzvPFwoacFjemfAzaCFXLpQr6MR553qG8YRKV_WxXlvhRtkp0xAgHwocKMxunlhFSxbiZzxCqG45uuULDjfv-id0axXajAotVeM_ejpi8QPMvfYEoq8nFvctJZpY6EkovCLeeIJ8yVWV22oop4mn1snveUjb14OtdMhc7dkEEcgWBiac4lravyPziSke8TpzdI_5OG4VSzsZTjhQEMADNFH8wXylv3ctJYBEXE9i1nSkbpE34w" alt="SmartSpend AI Finance Tracker preview" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-card-hover">
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <span class="font-label text-label-tech uppercase text-primary">PROJECT // 03</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">SMARTSPEND – AI FINANCE TRACKER</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  A personal finance application concept focused on helping users monitor expenses and understand spending habits through AI integration.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">React</span>
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">TypeScript</span>
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">Vite</span>
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">Gemini API</span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-6 pb-6 pt-4 border-t border-outline-variant flex items-center gap-3">
+              <a href="#projects" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-primary text-on-primary font-label text-label-lg uppercase hover:bg-primary-bright transition-colors duration-state-change">VIEW PROJECT</a>
+              <a href="https://github.com/gohilslok19-pixel" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-surface border border-outline text-on-surface font-label text-label-lg uppercase hover:border-primary transition-colors duration-state-change">GITHUB</a>
+            </footer>
+          </article>
+
+          <!-- FEATURED PROJECT 04 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-6 bg-surface-container border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col justify-between transition-colors duration-card-hover group">
+            <div>
+              <div class="overflow-hidden bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7xeNWVCAV7TccSiTuLwAkQeoF0lEzmM72HSVjeOToLE1PFqXFv5QXuplyyjllrUZqRksLtpIBo7e0cC-0EyLCgLzgpNUr9XCtULEneCEgLEOdIntON4DhLOItzgynHPcgfGInTgKOq0z_RVEPIG3cLu4LTSmHLzh0pbFM-pKlUVrKq5ptopjg8AF3_Wjblt-0HH7jl-WzS_cLqfqInu4oerKUKqC4Q3ofJSbrx8NPxPK2RKQkMXxp" alt="Hotel Management Web Application preview" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-card-hover">
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <span class="font-label text-label-tech uppercase text-primary">PROJECT // 04</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">HOTEL MANAGEMENT WEB APPLICATION</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  A web-based hotel management project focused on digitising hotel-related management tasks through a structured interface.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">HTML</span>
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">CSS</span>
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">JavaScript</span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-6 pb-6 pt-4 border-t border-outline-variant flex items-center gap-3">
+              <a href="#projects" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-primary text-on-primary font-label text-label-lg uppercase hover:bg-primary-bright transition-colors duration-state-change">VIEW PROJECT</a>
+              <a href="https://github.com/gohilslok19-pixel" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-surface border border-outline text-on-surface font-label text-label-lg uppercase hover:border-primary transition-colors duration-state-change">GITHUB</a>
+            </footer>
+          </article>
+
+          <!-- FEATURED PROJECT 05 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-6 bg-surface-container border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col justify-between transition-colors duration-card-hover group">
+            <div>
+              <div class="overflow-hidden bg-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAnbsM4dPL89oD3CwURzC5QYicTrRAPVC3gdzyht_vhLLva40La_piwSf8X4uPOqrqYHUl9QvSKeq5PFfwgLq0JTbNcTlI17mdm0_LzUmlUlDnwh332p5IMMP76fYm-8-6f_uxXvKhR7lzy6bfrN1vbPZg6cPjghwNHzrXSSHO0ISZCaSJP1Ii5SQa3QX2xoNVn0f1qwz7JaEu-P_pTAEBdyMajBUUOhenHadO7XHw3PtSfnQRFVY" alt="Align Posture App preview" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-card-hover">
+              </div>
+              <div class="p-6 flex flex-col gap-3">
+                <span class="font-label text-label-tech uppercase text-primary">PROJECT // 05</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">ALIGN – POSTURE APP</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  A posture-focused application concept designed to promote better posture awareness and body alignment.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span class="px-2.5 py-1 rounded bg-surface border border-outline-variant font-label text-label-sm text-on-surface">HTML</span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-6 pb-6 pt-4 border-t border-outline-variant flex items-center gap-3">
+              <a href="#projects" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-primary text-on-primary font-label text-label-lg uppercase hover:bg-primary-bright transition-colors duration-state-change">VIEW PROJECT</a>
+              <a href="https://github.com/gohilslok19-pixel" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-surface border border-outline text-on-surface font-label text-label-lg uppercase hover:border-primary transition-colors duration-state-change">GITHUB</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 05 / RECOGNITION -->
+    <!-- ========================================================= -->
+    <section id="achievements" class="reveal-section py-20 lg:py-24 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-16">
+        <div class="flex flex-col gap-3 mb-12">
+          <span class="font-label text-label-tech uppercase text-primary">05 / RECOGNITION</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface">
+            MILESTONES THAT <span class="text-primary">MATTER.</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+          <!-- ACHIEVEMENT 01 -->
+          <article data-component-id="card-achievement" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-8 flex flex-col gap-5 transition-colors duration-card-hover">
+            <div class="flex items-center justify-between">
+              <div class="w-12 h-12 rounded-lg bg-primary-container border border-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">emoji_events</span>
+              </div>
+              <span class="font-label text-label-tech uppercase text-primary-bright">ACHIEVEMENT // 01</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">DATASPRINT 2026</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary">RUNNER-UP</p>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Recognised as a runner-up in DataSprint 2026, demonstrating technical participation and problem-solving.
+            </p>
+          </article>
+
+          <!-- ACHIEVEMENT 02 -->
+          <article data-component-id="card-achievement" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container border border-outline-variant hover:border-primary rounded-lg p-8 flex flex-col gap-5 transition-colors duration-card-hover">
+            <div class="flex items-center justify-between">
+              <div class="w-12 h-12 rounded-lg bg-primary-container border border-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">military_tech</span>
+              </div>
+              <span class="font-label text-label-tech uppercase text-primary-bright">ACHIEVEMENT // 02</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">SMART INDIA HACKATHON PROJECT</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary">SIH26122 – PROJECTPULSE</p>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Worked on ProjectPulse, an AI-based solution concept for construction project progress tracking and schedule intelligence.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 06 / CERTIFICATIONS -->
+    <!-- ========================================================= -->
+    <section id="certificates" class="reveal-section py-20 lg:py-24 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-16">
+        <div class="flex flex-col gap-3 mb-12">
+          <span class="font-label text-label-tech uppercase text-primary">06 / CERTIFICATIONS</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface">
+            LEARNING NEVER <span class="text-primary">STOPS.</span>
+          </h2>
+        </div>
+
+        <!-- Expandable Certificate Gallery Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article data-component-id="card-certificate" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col justify-between transition-colors duration-card-hover">
+            <div>
+              <!-- Clean Certificate Preview Placeholder (No fake certificate image or credential ID) -->
+              <div class="h-44 bg-surface border-b border-outline-variant flex flex-col items-center justify-center gap-2 p-6 text-center tech-grid-bg">
+                <span class="material-symbols-outlined text-display-lg text-primary" aria-hidden="true">verified</span>
+                <span class="font-label text-label-tech uppercase text-on-surface-variant">CERTIFICATE PREVIEW PLACEHOLDER</span>
+              </div>
+              <div class="p-6 flex flex-col gap-2">
+                <span class="font-label text-label-tech uppercase text-primary-bright">ISSUED BY: SIMPLILEARN</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg uppercase text-on-surface">GENERATIVE AI LITERACY</h3>
+              </div>
+            </div>
+            <footer class="px-6 pb-6 pt-4 border-t border-outline-variant">
+              <button type="button" id="view-cert-btn" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-primary text-on-primary font-label text-label-lg uppercase hover:bg-primary-bright transition-colors duration-state-change">
+                <span>VIEW CERTIFICATE</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 07 / CONTACT -->
+    <!-- ========================================================= -->
+    <section id="contact" class="reveal-section py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+          <!-- Left: Contact Details & Social Links -->
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-tech uppercase text-primary">07 / CONTACT</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface text-balance">
+                HAVE AN IDEA? <span class="text-primary">LET&#39;S BUILD IT.</span>
+              </h2>
+            </div>
+
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+              &#34;I&#39;m always interested in connecting with creative minds, exploring innovative technologies, and collaborating on exciting projects.&#34;
+            </p>
+
+            <div class="flex flex-col gap-4 pt-2">
+              <a href="mailto:slokgohil953@gmail.com" class="flex items-center gap-4 p-4 rounded-lg bg-surface-container border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">mail</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-tech uppercase text-on-surface-variant">EMAIL</span>
+                  <span class="font-body text-body-md text-on-surface">slokgohil953@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="tel:9326304626" class="flex items-center gap-4 p-4 rounded-lg bg-surface-container border border-outline-variant hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">call</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-tech uppercase text-on-surface-variant">PHONE</span>
+                  <span class="font-body text-body-md text-on-surface tabular-nums">9326304626</span>
+                </div>
+              </a>
+
+              <div class="flex items-center gap-4 pt-2">
+                <a href="https://www.linkedin.com/in/slok-gohil" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-surface-container border border-outline-variant hover:border-primary text-on-surface font-label text-label-tech uppercase transition-colors duration-state-change">
+                  <svg class="w-4 h-4 fill-current text-primary" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                  <span>LINKEDIN</span>
+                </a>
+                <a href="https://github.com/gohilslok19-pixel" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-surface-container border border-outline-variant hover:border-primary text-on-surface font-label text-label-tech uppercase transition-colors duration-state-change">
+                  <svg class="w-4 h-4 fill-current text-primary" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+                  <span>GITHUB</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Premium Contact Form -->
+          <div class="lg:col-span-7">
+            <form id="contact-form" class="bg-surface-container border border-outline-variant rounded-lg p-6 md:p-8 flex flex-col gap-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                  <span data-design-text-token="label-tech" class="font-label text-label-tech uppercase text-on-surface-variant">NAME</span>
+                  <input type="text" required placeholder="Your name" class="w-full rounded bg-surface border border-outline-variant px-4 py-3 text-body-md text-on-surface placeholder-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors duration-state-change">
+                </label>
+
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-2">
+                  <span data-design-text-token="label-tech" class="font-label text-label-tech uppercase text-on-surface-variant">EMAIL</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-title-md">mail</span>
+                    <input type="email" required placeholder="you@domain.com" inputmode="email" class="w-full rounded bg-surface border border-outline-variant pl-11 pr-4 py-3 text-body-md text-on-surface placeholder-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors duration-state-change">
+                  </div>
+                </label>
+              </div>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                <span data-design-text-token="label-tech" class="font-label text-label-tech uppercase text-on-surface-variant">SUBJECT</span>
+                <input type="text" required placeholder="Project collaboration or inquiry" class="w-full rounded bg-surface border border-outline-variant px-4 py-3 text-body-md text-on-surface placeholder-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors duration-state-change">
+              </label>
+
+              <label class="flex flex-col gap-2">
+                <span data-design-text-token="label-tech" class="font-label text-label-tech uppercase text-on-surface-variant">MESSAGE</span>
+                <textarea rows="4" required placeholder="Tell me about your idea..." class="w-full rounded bg-surface border border-outline-variant px-4 py-3 text-body-md text-on-surface placeholder-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-colors duration-state-change"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-primary text-on-primary font-label uppercase tracking-wider shadow-[0_0_20px_rgba(255,30,30,0.3)] hover:bg-primary-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-95 transition-transform transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="text-label-lg font-label">SEND MESSAGE</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                </button>
+                <span id="contact-status" class="hidden font-body text-body-sm text-primary-bright">Message prepared. Thank you for reaching out!</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- CINEMATIC FOOTER -->
+  <!-- ========================================================= -->
+  <footer class="bg-surface-container border-t border-outline-variant py-12">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-16 flex flex-col gap-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <div class="flex items-center justify-center w-10 h-10 rounded bg-surface border border-primary">
+            <span class="font-display text-title-lg text-primary">SG</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display text-title-lg uppercase text-on-surface">SLOK GOHIL</span>
+            <span class="font-label text-label-tech uppercase text-primary-bright">BUILD. INNOVATE. GROW.</span>
+          </div>
+        </div>
+
+        <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-6">
+          <a href="#home" class="font-label text-label-tech uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">HOME</a>
+          <a href="#about" class="font-label text-label-tech uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">ABOUT</a>
+          <a href="#skills" class="font-label text-label-tech uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">SKILLS</a>
+          <a href="#projects" class="font-label text-label-tech uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">PROJECTS</a>
+          <a href="#contact" class="font-label text-label-tech uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">CONTACT</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://github.com/gohilslok19-pixel" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-10 h-10 rounded bg-surface border border-outline-variant hover:border-primary flex items-center justify-center text-on-surface hover:text-primary transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/slok-gohil" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-10 h-10 rounded bg-surface border border-outline-variant hover:border-primary flex items-center justify-center text-on-surface hover:text-primary transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="border-t border-outline-variant pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-body text-body-sm text-on-surface-variant">&#34;Designed with curiosity. Built with code.&#34;</p>
+        <p class="font-label text-label-tech uppercase text-on-surface-variant">© 2026 SLOK GOHIL. ALL RIGHTS RESERVED.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Toast Notification -->
+  <div id="toast-banner" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 bg-surface-container border border-primary rounded-lg px-5 py-3.5 shadow-[0_0_24px_rgba(255,30,30,0.3)] flex items-center gap-3">
+    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">info</span>
+    <span id="toast-text" class="font-body text-body-sm text-on-surface">Action confirmed.</span>
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isHidden = drawer.classList.contains('hidden');
+          drawer.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        drawer.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Portrait local preview upload
+      var uploadInput = document.getElementById('portrait-upload-input');
+      var previewBox = document.getElementById('portrait-preview-container');
+      var uploadedImg = document.getElementById('portrait-uploaded-img');
+      if (uploadInput && previewBox && uploadedImg) {
+        uploadInput.addEventListener('change', function (e) {
+          var file = e.target.files && e.target.files[0];
+          if (!file) return;
+          var reader = new FileReader();
+          reader.onload = function (ev) {
+            uploadedImg.src = ev.target.result;
+            uploadedImg.classList.remove('hidden');
+            previewBox.classList.add('hidden');
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      // Skill category filter tabs
+      var filterBtns = document.querySelectorAll('.skill-filter-btn');
+      var skillGroups = document.querySelectorAll('.skill-group');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-skill-filter');
+          filterBtns.forEach(function (b) {
+            b.classList.remove('bg-primary', 'text-on-primary');
+            b.classList.add('bg-surface-container', 'border', 'border-outline-variant', 'text-on-surface-variant');
+          });
+          btn.classList.add('bg-primary', 'text-on-primary');
+          btn.classList.remove('bg-surface-container', 'border', 'border-outline-variant', 'text-on-surface-variant');
+
+          skillGroups.forEach(function (group) {
+            if (filter === 'all' || group.getAttribute('data-skill-group') === filter) {
+              group.classList.remove('hidden');
+            } else {
+              group.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Toast helper
+      var toast = document.getElementById('toast-banner');
+      var toastText = document.getElementById('toast-text');
+      var toastTimer;
+      function showToast(msg) {
+        if (!toast || !toastText) return;
+        toastText.textContent = msg;
+        toast.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.add('hidden');
+        }, 3500);
+      }
+
+      var resumeBtn = document.getElementById('resume-trigger-btn');
+      if (resumeBtn) {
+        resumeBtn.addEventListener('click', function () {
+          showToast('Connect via email or LinkedIn to request the latest resume.');
+        });
+      }
+
+      var certBtn = document.getElementById('view-cert-btn');
+      if (certBtn) {
+        certBtn.addEventListener('click', function () {
+          showToast('Generative AI Literacy — Issued by Simplilearn.');
+        });
+      }
+
+      var contactForm = document.getElementById('contact-form');
+      var contactStatus = document.getElementById('contact-status');
+      if (contactForm && contactStatus) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          contactStatus.classList.remove('hidden');
+          showToast('Message ready — thank you for connecting!');
+          contactForm.reset();
+        });
+      }
+
+      // Scroll-triggered section reveal & active nav tracking
+      var sections = document.querySelectorAll('main section[id]');
+      var navLinks = document.querySelectorAll('.nav-link');
+      if ('IntersectionObserver' in window) {
+        var revealObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+            }
+          });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal-section').forEach(function (el) {
+          revealObs.observe(el);
+        });
+
+        var navObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var id = entry.target.getAttribute('id');
+              navLinks.forEach(function (link) {
+                if (link.getAttribute('data-nav-link') === id) {
+                  link.classList.add('text-primary', 'border-primary');
+                  link.classList.remove('text-on-surface-variant', 'border-transparent');
+                } else {
+                  link.classList.remove('text-primary', 'border-primary');
+                  link.classList.add('text-on-surface-variant', 'border-transparent');
+                }
+              });
+            }
+          });
+        }, { rootMargin: '-40% 0px -50% 0px' });
+
+        sections.forEach(function (sec) {
+          navObs.observe(sec);
+        });
+      } else {
+        document.querySelectorAll('.reveal-section').forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      // Subtle red glowing particles in hero
+      var canvas = document.getElementById('hero-particles');
+      if (canvas && canvas.getContext && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        var ctx = canvas.getContext('2d');
+        var particles = [];
+        function resizeCanvas() {
+          canvas.width = canvas.offsetWidth;
+          canvas.height = canvas.offsetHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+        for (var i = 0; i < 28; i++) {
+          particles.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            r: Math.random() * 1.8 + 0.8,
+            vx: (Math.random() - 0.5) * 0.35,
+            vy: (Math.random() - 0.5) * 0.35,
+            a: Math.random() * 0.5 + 0.2
+          });
+        }
+        function tick() {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          particles.forEach(function (p) {
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.x < 0) p.x = canvas.width;
+            if (p.x > canvas.width) p.x = 0;
+            if (p.y < 0) p.y = canvas.height;
+            if (p.y > canvas.height) p.y = 0;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255, 30, 30, ' + p.a + ')';
+            ctx.fill();
+          });
+          requestAnimationFrame(tick);
+        }
+        tick();
+      }
+    })();
+  </script>
+
+
+</body></html>
